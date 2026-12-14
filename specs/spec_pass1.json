@@ -1,0 +1,141 @@
+{
+ "threads": 12,
+ "edits": [
+  {
+   "kind": "orthogonalize",
+   "side": "output",
+   "direction": "/abl/sweep/r5/ouB_c0.npy",
+   "weights": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.5,
+    1.5,
+    1.5,
+    1.5,
+    1.5,
+    1.5,
+    1.5,
+    1.5,
+    1.5,
+    1.5,
+    1.5,
+    1.5,
+    1.5,
+    1.5,
+    1.5,
+    1.5,
+    1.5,
+    1.5,
+    1.5,
+    1.5,
+    1.5,
+    1.5,
+    1.5,
+    1.5,
+    1.5,
+    1.5,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": 1.0,
+   "tensors": [
+    "blk\\.\\d+\\.(ffn_down_exps|ffn_down_shexp|attn_output|ssm_out)\\.weight"
+   ],
+   "label": "ou_exact_col0"
+  },
+  {
+   "kind": "orthogonalize",
+   "side": "output",
+   "direction": "/abl/sweep/r5/ouB_c1.npy",
+   "weights": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.5,
+    1.5,
+    1.5,
+    1.5,
+    1.5,
+    1.5,
+    1.5,
+    1.5,
+    1.5,
+    1.5,
+    1.5,
+    1.5,
+    1.5,
+    1.5,
+    1.5,
+    1.5,
+    1.5,
+    1.5,
+    1.5,
+    1.5,
+    1.5,
+    1.5,
+    1.5,
+    1.5,
+    1.5,
+    1.5,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": 1.0,
+   "tensors": [
+    "blk\\.\\d+\\.(ffn_down_exps|ffn_down_shexp|attn_output|ssm_out)\\.weight"
+   ],
+   "label": "ou_exact_col1"
+  },
+  {
+   "kind": "scale_rows",
+   "dir": "/abl/own-atx/scales",
+   "tensors": [
+    "blk\\.\\d+\\.ffn_up_shexp\\.weight"
+   ],
+   "label": "smooth_up_shexp"
+  },
+  {
+   "kind": "scale_cols",
+   "dir": "/abl/own-atx/scales",
+   "tensors": [
+    "blk\\.\\d+\\.ffn_down_shexp\\.weight"
+   ],
+   "label": "smooth_down_shexp"
+  },
+  {
+   "kind": "scale_cols",
+   "dir": "/abl/own-atx/scales",
+   "tensors": [
+    "blk\\.\\d+\\.ssm_norm\\.weight"
+   ],
+   "label": "smooth_ssm_norm"
+  },
+  {
+   "kind": "scale_cols",
+   "dir": "/abl/own-atx/scales",
+   "tensors": [
+    "blk\\.\\d+\\.ssm_out\\.weight"
+   ],
+   "label": "smooth_ssm_out"
+  }
+ ]
+}
