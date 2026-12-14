@@ -4,7 +4,7 @@
 
 > **A note from the author:** I'm new to uncensoring models, so this is still a bit of an experiment. I took the OpenUncensored edit and put it on jakeatx's fast ATX quant, first as a runtime LoRA and now (2026-12-13) merged properly into the weights before quantization, and then measured what came out. The remaining refusals are mostly soft evasion rather than hard "I can't", and the speed cost is gone. It can probably still be improved, for example by tuning the edit for this quant or doing a deeper fidelity check. I'd greatly appreciate it if someone more experienced in this field made a better version than I can at the moment. Feedback, issues and pull requests are very welcome.
 
-![hero](charts/hero.gif)
+![hero](charts/header.gif)
 
 ## Speed: llama.cpp vs llamAmpere
 
